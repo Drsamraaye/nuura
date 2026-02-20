@@ -57,7 +57,7 @@ export default function Navbar() {
                                 />
                             </div>
                             <span className="text-foreground text-lg md:text-xl font-bold tracking-tight group-hover:text-primary transition-colors">
-                                Nuura <span className="text-primary italic">Xuseen</span>
+                                Noura <span className="text-primary italic">Hussein</span>
                             </span>
                         </Link>
                     </div>
@@ -136,7 +136,25 @@ export default function Navbar() {
             {/* Mobile Menu */}
             {isOpen && (
                 <div className="lg:hidden bg-white/95 backdrop-blur-xl border-b border-primary/5 animate-fade-in-down max-h-[80vh] overflow-y-auto">
-                    <div className="px-4 pt-2 pb-6 space-y-2">
+                    {/* Mobile Menu Header/Branding */}
+                    <div className="px-6 py-8 border-b border-primary/5 mb-4 bg-primary/5">
+                        <div className="flex items-center gap-4">
+                            <div className="relative w-16 h-16 rounded-full overflow-hidden border-2 border-primary/20 shadow-lg">
+                                <Image
+                                    src="/serena.jpeg"
+                                    alt="Nuura Xuseen"
+                                    fill
+                                    className="object-cover"
+                                />
+                            </div>
+                            <div>
+                                <div className="text-foreground font-bold text-xl tracking-tight">Noura <span className="text-primary italic">Hussein</span></div>
+                                <p className="text-muted text-xs font-medium mt-1">Social Impact Strategist</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div className="px-4 pb-8 space-y-2">
                         {navLinks.map((link) => (
                             <div key={link.name}>
                                 {link.subLinks ? (

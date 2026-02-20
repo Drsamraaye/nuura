@@ -12,23 +12,23 @@ export default function Home() {
                 <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-primary/5 rounded-full blur-[120px] -z-10"></div>
                 <div className="absolute bottom-0 left-0 w-[300px] h-[300px] bg-accent/5 rounded-full blur-[100px] -z-10"></div>
 
-                <div className="flex flex-col md:flex-row items-center gap-16 md:gap-24">
-                    <div className="flex-[1.2] space-y-10 animate-fade-in-left">
+                <div className="flex flex-col-reverse md:flex-row items-center gap-12 md:gap-24">
+                    <div className="flex-[1.2] space-y-10 animate-fade-in-left flex flex-col items-center md:items-start text-center md:text-left">
                         <div className="inline-flex items-center space-x-3 bg-primary/5 border border-primary/10 px-5 py-2 rounded-full">
                             <span className="w-2.5 h-2.5 bg-primary rounded-full animate-pulse"></span>
                             <span className="text-primary text-[10px] font-bold uppercase tracking-[0.2em]">Open for Collaboration</span>
                         </div>
 
                         <h1 className="text-4xl sm:text-6xl md:text-8xl font-bold text-foreground leading-[0.95] tracking-tighter">
-                            Empowering <span className="text-primary font-serif italic">Communities</span> <br />
+                            Empowering <span className="text-primary font-serif italic">Communities</span> <br className="hidden md:block" />
                             through <span className="text-accent underline decoration-accent/20 underline-offset-8">Dedication</span>.
                         </h1>
 
                         <p className="text-xl md:text-2xl text-muted leading-relaxed max-w-2xl font-medium">
-                            I am <span className="text-foreground font-bold border-b-2 border-accent/20">Nuura Xuseen</span>, a social impact strategist focused on community development and sustainable social work.
+                            I am <span className="text-foreground font-bold border-b-2 border-accent/20">Noura Hussein</span>, a social impact strategist focused on community development and sustainable social work.
                         </p>
 
-                        <div className="flex flex-wrap gap-4 md:gap-6 pt-4">
+                        <div className="flex flex-wrap justify-center md:justify-start gap-4 md:gap-6 pt-4">
                             <Link href="/contact" className="w-full sm:w-auto">
                                 <Button size="lg" className="w-full px-10 py-7 rounded-full text-sm font-bold uppercase tracking-widest flex items-center justify-center gap-3 group shadow-2xl shadow-primary/20">
                                     Collaborate With Me <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
@@ -42,7 +42,7 @@ export default function Home() {
                         </div>
                     </div>
 
-                    <div className="flex-1 relative animate-fade-in-right">
+                    <div className="flex-1 relative animate-fade-in-right w-full">
                         <div className="relative w-full aspect-[4/5] max-w-lg mx-auto group">
                             {/* Decorative Background Elements */}
                             <div className="absolute inset-0 bg-primary/20 rounded-[3rem] blur-3xl opacity-20 -z-10 group-hover:opacity-40 transition-opacity duration-1000"></div>
@@ -52,7 +52,7 @@ export default function Home() {
                             <div className="w-full h-full rounded-[3rem] overflow-hidden shadow-2xl border-4 border-white relative z-10 transition-transform duration-700 group-hover:-translate-y-2">
                                 <Image
                                     src="/serena.jpeg"
-                                    alt="Nuura Xuseen"
+                                    alt="Noura Hussein"
                                     fill
                                     className="object-cover transition-transform duration-1000 group-hover:scale-110"
                                 />

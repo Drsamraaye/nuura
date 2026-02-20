@@ -40,7 +40,7 @@ export default function AboutPage() {
                         <Card className="bg-accent/5 border-accent/20 p-6 md:p-12 h-auto" title="Personal Profile">
                             <div className="space-y-4 md:space-y-6 mt-4">
                                 <p className="text-muted text-base md:text-lg leading-relaxed">
-                                    My name is <span className="text-foreground font-bold underline decoration-primary/30 decoration-4">Nuura Xuseen</span>. I am a passionate learner who strongly believes in self-development, discipline, and continuous learning.
+                                    My name is <span className="text-foreground font-bold underline decoration-primary/30 decoration-4">Noura Hussein</span>. I am a passionate learner who strongly believes in self-development, discipline, and continuous learning.
                                 </p>
                                 <p className="text-muted text-base md:text-lg leading-relaxed italic">
                                     "I enjoy improving my English, learning new skills, and engaging in meaningful conversations that help me grow personally and professionally."
